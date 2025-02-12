@@ -11,10 +11,10 @@
 - Custom Server Support: Configure the mod to upload screenshots to your own server, providing flexibility and control over your shared content. The mod supports HTTP POST requests using multipart form data, making it compatible with custom servers or APIs.
 
 ## Getting Started
-1. **Installation Guide**
+1. [**Installation Guide**](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Installation-Guide)
 Step-by-step instructions to install the mod in your Minecraft setup.
 
-2. **Configuration**
+2. [**Configuration**](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Config)
 Learn how to configure the mod’s settings, such as upload destinations and other preferences.
 
 3. **Usage Guide**
