@@ -10,6 +10,7 @@
 
 - Custom Server Support: Configure the mod to upload screenshots to your own server, providing flexibility and control over your shared content. The mod supports HTTP POST requests using multipart form data, making it compatible with custom servers or APIs.
 
+## Getting Started
 1. **Installation Guide**
 Step-by-step instructions to install the mod in your Minecraft setup.
 
