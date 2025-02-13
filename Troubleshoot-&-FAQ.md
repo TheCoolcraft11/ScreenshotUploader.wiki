@@ -44,7 +44,7 @@ Yes! You can share screenshots by providing a public link or placing a screensho
 The ingame gallery displays your local or all screenshots uploaded by players depending you can toggle between the galleries at the top. You can browse the gallery, view images, and click on them for more details.
 
 ##### 7. Can I use my own webserver?
-Yes! Check the Developer Docs for more info
+Yes! Check the [Developer Docs](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Developer-Documentation) for more info
 
 ##### 8. Can I use this mod on a Minecraft server?
 Yes! The mod supports server integration, and you can set up a server-wide gallery that allows all players to view screenshots from other players.
