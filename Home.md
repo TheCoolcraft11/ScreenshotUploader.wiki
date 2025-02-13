@@ -23,5 +23,5 @@ A guide on how to upload, view, and share your screenshots once the mod is insta
 4. [**Troubleshooting & FAQ**](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Troubleshoot-&-FAQ)
 Solutions to common issues and answers to frequently asked questions.
 
-5. **Developer Documentation**
+5. [**Developer Documentation**](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Developer-Documentation)
 Learn how to create your own webserver to handle screenshots
