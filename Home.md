@@ -17,7 +17,7 @@ Step-by-step instructions to install the mod in your Minecraft setup.
 2. [**Configuration**](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Config)
 Learn how to configure the mod’s settings, such as upload destinations and other preferences.
 
-3. **Usage Guide**
+3. [**Usage Guide**](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Usage-Guide)
 A guide on how to upload, view, and share your screenshots once the mod is installed.
 
 4. **Troubleshooting & FAQ**
