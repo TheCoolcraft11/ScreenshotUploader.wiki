@@ -1,6 +1,6 @@
 # Config
 
-### Client Config:
+### Client Config
 
 - `enableMod`: Determines if the mod should be enabled.  
   `Default: true`
