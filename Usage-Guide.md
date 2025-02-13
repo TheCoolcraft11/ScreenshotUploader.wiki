@@ -1,7 +1,7 @@
 # Usage Guide
 
 ### 1. Taking and Uploading Screenshots
-- Press the default screenshot key (F2) to capture a screenshot.
+- Press the default screenshot key (F2) to capture a screenshot. By default only the screenshot which were taken with no HUD(F1) will get uploaded
 - The mod will automatically compress and upload the screenshot to the configured upload target.
 - A confirmation message with a shareable link will appear in chat.
 
