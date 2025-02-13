@@ -29,7 +29,7 @@
 ## FAQ
 
 ##### 1. What is the Screenshot Uploader Mod?
-The Screenshot Uploader Mod allows Minecraft players to upload screenshots to a web gallery, view them in-game, and share them with others. It features automatic compression, multi-upload support, and a customizable gallery system.
+The Screenshot Uploader Mod allows Minecraft players to upload screenshots to a web gallery, view them in-game, and share them with others. It features multi-upload support, an ingame editor, and a customizable gallery system.
 
 ##### 2. How do I upload a screenshot?
 Once the mod is installed, press the designated keybind to take a screenshot in the game. The screenshot will automatically upload to the specified destination (local gallery, server gallery, or cloud service).
