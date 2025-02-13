@@ -20,7 +20,7 @@ Learn how to configure the mod’s settings, such as upload destinations and oth
 3. [**Usage Guide**](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Usage-Guide)
 A guide on how to upload, view, and share your screenshots once the mod is installed.
 
-4. **Troubleshooting & FAQ**
+4. [**Troubleshooting & FAQ**](https://github.com/TheCoolcraft11/ScreenshotUploader/wiki/Troubleshoot-&-FAQ)
 Solutions to common issues and answers to frequently asked questions.
 
 5. **Developer Documentation**
