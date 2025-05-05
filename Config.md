@@ -77,22 +77,57 @@
 - `highlightRotationSpeed`: The speed at which the highlighted sign/item rotates.  
   `Default: 0.55`
 
+- `deleteOldScreenshots`: If old, not liked screenshots should automatically be deleted at start up.
+  `Default: true`
+
+- `deleteAfterDays`: Number of days after which old screenshots will be deleted
+  `Default: 30`
+
+- `saveJsonData`: If the mod should save Metadata of the screenshots as a JSON file. Can be displayed in the ingame gallery
+  `Default: false`
+
+- `askBeforeUpload`: If the mod should display a screen to select what to do with the screenshot after taking a screenshot
+  `Default: false`
+
 ### Server-Config
 - `screenshotWebserver`:  Determines if an integrated webserver with a screenshot gallery should be started. 
   `Default: true`
-- `port`: Port of the Webserver.  `Default: 4567`
-- `allowDelete`: Allow **EVERYONE** to delete screenshot from the gallery.  `Default: false`
+
+- `port`: Port of the Webserver.  
+  `Default: 4567`
+
+- `allowDelete`: Allow **EVERYONE** with the passphrase to delete screenshots in the web gallery
+   `Default: false`
+
+- `deletionPassphrase`: Passphrase for deleting screenshots from the web gallery, Leave empty to allow everyone to delete screenshots(**NOTE: Everyone with the passphrase will be able to delete the screenshots**)
+  `Default: ""`
+
+- `allowOpsToDelete`: Allow OPs to delete ALL screenshots ingame
+  `Default: true`
+
+- `allowPlayersToDelete`: Allow non OP players to delete ALL screenshots ingame
+   `Default: false`
+
+- `allowPlayersToDeleteOwn`: Allow Players to delete their own screenshots ingame
+  `Default: true`
+
 - `websiteURL`: The public URL of the webserver (**must be configured for proper functionality**).
   `Default : ""`
+
 - `senGalleryUrlToClient`: if the a url with a list of all screenshots should be sent to the client(required for ingame server gallery to work). 
    `Default: true`
+
 - `sendUrlToClient`: If the server should send an uploadUrl to the clients: 
    `Default: true`
+
 - `useCustomWebURL`: Replace the server's upload URL with a custom one sent to the player.
    `Default: false`
+
 - `customWebURL`: The custom URL to send to players.
   `Default: ""`
+
 - `sendDiscordWebhook`: If the server should send a Discord Message in a channel _(Requires Thread Channel `webhookUrl` needs to be set in order to work)_ 
    `Default: false`
+
 - `webhookUrl`: The Url of the Discord webhook
   `Default: ""`
