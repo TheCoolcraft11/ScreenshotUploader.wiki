@@ -33,3 +33,53 @@
 ### 6. Server-Wide Gallery
 - The server-wide gallery displays all players’ uploaded screenshots.
 - Accessible through the web interface or the server gallery tab
+
+### 7. Screenshot Search
+- With the screenshot search you can find any screenshot
+
+#### Search Syntax
+- **Name Search: `2025-05-22_14.36.48.png`
+- **Field Search**: `biome:plains`
+- **Comparaison Operators**: `health:<10` / `health:>10` / `health:<=10` / `health:>=10`
+- **Date Search**: `date:>=01.05.2025`
+- **Album / Tag Search**: `album:Survival`
+
+#### Search Operators
+- ```username:```
+- ```server:```
+- ```world:```
+- ```coordinates:```
+- ```location:```
+- ```facing:```
+- ```player:```
+- ```biome:```
+- ```seed:```
+- ```world_info:```
+- ```worldtime:```
+- ```weather:```
+- ```difficulty:```
+- ```health:```
+- ```food:```
+- ```air:```
+- ```speed:```
+- ```x:```
+- ```y:```
+- ```z:```
+- ```date:```
+- ```day:```
+- ```time:```
+- ```tag:```
+- ```album:```
+
+#### Special Search Terms
+
+- `today`
+- `yesterday`
+- `week`
+- `month`
+
+#### Tips
+
+- Search is not case-sensitive
+- Search Terms can be combined, `biome: Plains, y: > 10, date: month, y: > 100, weather: Rain, speed: >= 10`
+-Search Field can be focused by pressing `CTRL+F`
