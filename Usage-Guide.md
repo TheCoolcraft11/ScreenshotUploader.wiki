@@ -82,4 +82,4 @@
 
 - Search is not case-sensitive
 - Search Terms can be combined, `biome: Plains, y: > 10, date: month, y: > 100, weather: Rain, speed: >= 10`
--Search Field can be focused by pressing `CTRL+F`
+- Search Field can be focused by pressing `CTRL+F`
